@@ -81,14 +81,14 @@ input[type="submit"]:hover {
   margin-top: 1rem;
 }
 .option-card {
-  border: 1px solid #ccc;
-  border-radius: 6px;          /* thêm bo góc nhẹ */
+  display: block;
   padding: 1rem;
-  text-decoration: none;
-  color: #00796b;
-  font-weight: 600;
-  display: block;              /* block để chiếm toàn bộ hàng -> xuống dòng */
+  border: 1px solid #000;  /* viền đen */
+  border-radius: 6px;      /* bo góc nhẹ */
   background: #fff;
+  text-decoration: none;
+  color: #000;
+  font-weight: 600;
   transition: background 0.2s, border-color 0.2s;
 }
 .option-card:hover {
