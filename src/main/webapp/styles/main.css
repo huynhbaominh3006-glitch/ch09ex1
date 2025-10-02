@@ -76,17 +76,18 @@ input[type="submit"]:hover {
 /* Option card (cho album list hoặc các lựa chọn) */
 .option-list {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: 1fr; /* mỗi option chiếm 1 hàng */
   gap: 1rem;
   margin-top: 1rem;
 }
 .option-card {
   border: 1px solid #ccc;
+  border-radius: 6px;          /* thêm bo góc nhẹ */
   padding: 1rem;
   text-decoration: none;
   color: #00796b;
   font-weight: 600;
-  display: block;
+  display: block;              /* block để chiếm toàn bộ hàng -> xuống dòng */
   background: #fff;
   transition: background 0.2s, border-color 0.2s;
 }

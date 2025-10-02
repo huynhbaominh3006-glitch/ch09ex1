@@ -3,7 +3,7 @@
 <html>
 <head>
   <title>List of albums</title>
-  <link rel="stylesheet" href="styles/main.css?v=3">
+  <link rel="stylesheet" href="styles/main.css?v=4">
 </head>
 <body>
   <div class="page">
