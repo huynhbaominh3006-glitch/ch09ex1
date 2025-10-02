@@ -1,98 +1,96 @@
-/* Page + reset nhẹ */
-* { box-sizing: border-box; }
-html,body { height:100%; margin:0; }
+/* Reset */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+
+/* Toàn trang trắng, căn giữa */
 body {
   font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
-  background: linear-gradient(135deg,#e6f9f4,#dff7ee);
-  color:#123;
-  padding: 2rem;
+  background: #fff;
+  color: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
 }
 
-/* Trung tâm hóa trang + giới hạn chiều rộng */
-.page { max-width:1200px; margin:0 auto; }
-
-/* GRID: left = nội dung, right = form */
+/* Container chính */
 .container {
-  display: grid;
-  grid-template-columns: 1fr 420px; /* trái linh hoạt, phải cố định cho form */
-  gap: 2rem;
-  align-items: start;
-  align-content: start;
+  width: 100%;
+  max-width: 500px;
 }
 
-/* .hero: tiêu đề + mô tả ở cột trái */
-.hero h1 {
-  font-size: 2.4rem;
-  margin: 0 0 0.4rem 0;
-  color: #00796b;
-  line-height: 1.05;
-}
-.hero p {
-  margin: 0;
-  color: #16594f;
-  font-size: 1.05rem;
-  max-width: 80ch;     /* giới hạn chiều rộng đoạn mô tả cho dễ đọc */
-  word-wrap: break-word;
-}
-
-/* Form card (cột phải) */
+/* Form box */
 .form-card {
   background: #fff;
-  padding: 1.6rem;
-  border-radius: 12px;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
-}
-
-/* Form controls - label trên input (block), không float */
-.form-group { margin-bottom: 1rem; }
-label {
-  display: block;
-  font-weight: 700;
-  color: #234;
-  margin-bottom: 0.35rem;
-}
-input[type="text"],
-input[type="email"] {
+  border: 1px solid #ccc;
+  border-radius: 0;       /* vuông */
+  padding: 2rem;
   width: 100%;
-  padding: 0.7rem 0.9rem;
-  border-radius: 8px;
-  border: 1px solid #bfe6de;
-  font-size: 0.95rem;
-  transition: box-shadow .18s, border-color .18s;
-}
-input[type="text"]:focus,
-input[type="email"]:focus {
-  outline: none;
-  border-color: #26a69a;
-  box-shadow: 0 0 8px rgba(38,166,154,0.25);
 }
 
-/* Nút submit */
+/* Tiêu đề */
+h1 {
+  font-size: 1.8rem;
+  text-align: center;
+  margin-bottom: 1.2rem;
+  color: #000;
+}
+
+/* Group field */
+.form-group {
+  margin-bottom: 1rem;
+}
+label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 0.4rem;
+}
+
+/* Input */
+input[type="text"],
+input[type="email"],
+select {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 0;
+  font-size: 0.95rem;
+}
+
+/* Submit button */
 input[type="submit"] {
   width: 100%;
-  padding: 0.8rem;
-  border-radius: 10px;
-  border: none;
-  font-weight: 700;
-  font-size: 1rem;
+  padding: 0.9rem;
+  background: #000;
   color: #fff;
-  background: linear-gradient(135deg,#26a69a,#2bb673);
+  border: none;
+  border-radius: 0;
+  font-weight: bold;
   cursor: pointer;
-  margin-top: 0.4rem;
 }
 input[type="submit"]:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  background: #444;
 }
 
-/* TABLE ví dụ — đẹp hơn và responsive */
-table { width:100%; border-collapse:collapse; margin-top:1rem; }
-th { background:#26a69a; color:#fff; padding:0.6rem; text-align:left; }
-td { padding:0.6rem; border-top:1px solid #eaf7f3; }
-
-/* Mobile: stack cột (form xuống dưới nội dung) */
-@media (max-width:900px) {
-  .container { grid-template-columns: 1fr; }
-  .hero h1 { font-size: 1.8rem; }
-  .form-card { margin-top: 1rem; }
+/* Option card (cho album list hoặc các lựa chọn) */
+.option-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.option-card {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  text-decoration: none;
+  color: #00796b;
+  font-weight: 600;
+  display: block;
+  background: #fff;
+  transition: background 0.2s, border-color 0.2s;
+}
+.option-card:hover {
+  background: #f7f7f7;
+  border-color: #999;
 }
